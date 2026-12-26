@@ -1,0 +1,109 @@
+<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Width="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType={x:Type ContentControl}}, Path=ActualWidth, FallbackValue=770}"
+      Height="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType={x:Type ContentControl}}, Path=ActualHeight, FallbackValue=600}">
+  <Grid Margin="12">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+    <TabControl Background="#252629" BorderBrush="#62666A">
+      <TabItem Header="Fleet orders">
+        <ScrollViewer Background="#252629" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Margin="18,14,24,12">
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Southern Sentinel ’85</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Six fleet actions take you from Addu to Darwin and back to the Nicobar Basin. Seven optional sorties can change later battles. Each closes when you win the fleet action listed on the next tab.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Historical Reinforcements (default)</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">HMAS Perth, USS Moosbrugger and HMS Brilliant form your first group at Addu. Check Reserve for two ships each at Sunda, Lombok and Darwin, then a cruiser before Last Light.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Points-Based</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Easy starts with 650 points, Moderate with 500 and Difficult with 400. Your navy’s ships cost 20% less. On Difficult, buy helicopters under Aircraft. Confirm the task force, then assign them to ships under Airwing.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Which ships must survive?</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Your flagship must survive every fleet action except 05 Darwin Lifeline. At Darwin, at least one of your deployed ships must survive. HMAS Hobart is already on station and does not count.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Before sailing</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Drag ships from Reserve onto your group. Place the group in the blue box and check Deployment. Fleet actions allow up to twelve ships. Picket and Lifeline South each take one escort. Other sorties supply their own forces.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Convoys</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Merchants share contacts, steer their own courses and stop inside the marked exit. Protect them until the action ends. Confirm each target’s identity near neutral shipping.</TextBlock>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Optional sorties">
+        <ScrollViewer Background="#252629" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Margin="18,14,24,12">
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Before 03   /   Sunda Gate</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">03A   Sink the Sabang oiler and withdraw to deny a Soviet missile boat its fuel.<LineBreak/><LineBreak/>03B   Put eight specialists ashore at Christmas Island within forty minutes, then withdraw Glamorgan. The relay identifies both screen leaders for three minutes.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Before 04   /   Lombok</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">04A   Escort at least three of four ships through Sunda and keep your ship afloat. The commodore reports the lead ship at Lombok for the opening three minutes.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Before 05   /   Darwin</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">05A   Deliver at least two of three supply ships, destroy the raiders and keep your selected escort afloat. The fleet rearms at Darwin. HMAS Canberra joins if she survives.<LineBreak/><LineBreak/>05B   Sink both supply ships. At least one F-111C must survive. This grounds the Soviet anti-submarine patrol at Darwin. The scout still flies.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Before 06   /   Last Light</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">06A   Protect Broadsword and sink the light carrier and its escorts to identify the Nicobar leader for three minutes.<LineBreak/><LineBreak/>06B   Sink the supply ship and get Otama out to ground the Soviet anti-submarine patrol.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Planning</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">You may skip any of these sorties. A side mission can cost ships or aircraft. Check the map and the resupply rules before committing your only escort.</TextBlock>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Stores and air">
+        <ScrollViewer Background="#252629" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Margin="18,14,24,12">
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Starting Airborne Flights</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">The map card can show 0/1 even with an Orion assigned. Select Manage to check the aircraft, its loadout and the stores reserved for the flight.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Deck preparation</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Use Air Ops to prepare your flight. The British Type 22 frigates carry two Lynx helicopters. The other British escorts in the builder carry one. Check deck space, weapons and preparation times before you sail.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Diego Garcia</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Three VP-26 Orions support the first two fleet actions and the final sweep. A replacement follows the Darwin action. Keep a patrol aircraft available for Last Light.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Darwin and Learmonth</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Four Australian Orions are based at Darwin. Patrol tasking starts at Lombok. Northern Shield draws on Darwin’s fighters. Learmonth supplies the F-111C detachment for Hammer.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Rearming and repairs</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">The 1985 loadouts unlock after Sunda. Ports can repair light or moderate damage. Darwin offers repairs even if you skip Lifeline South (05A).<LineBreak/><LineBreak/>If you win 05A, the fleet rearms when Darwin Lifeline (05) begins. The planner may still show the old ammunition counts. Check your magazines at sea.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Recovery</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Leave enough fuel to return. Aircraft lost on one sortie can leave the next one short. In Points-Based mode, rescuing ten survivors in a mission earns one campaign point.</TextBlock>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Honours">
+        <ScrollViewer Background="#252629" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Margin="18,14,24,12">
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Addu Watch Ribbon</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Destroy the raiding group and both support ships at Addu.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Lombok Soundings Ribbon</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Sink the submarine as well as the surface group at Lombok.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Two Patrols Commendation</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Sink the supply ships and withdraw safely in both Silent Watch and Silent Ledger.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Darwin Convoy Commendation</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Win Lifeline South and Darwin Lifeline without losing a merchant in the Darwin action.</TextBlock>
+            <TextBlock FontWeight="Bold" Foreground="#F1CC88" FontSize="18" TextWrapping="Wrap" Margin="0,0,0,5">Southern Sentinel Campaign Ribbon</TextBlock>
+            <TextBlock Foreground="#F1F2F2" FontSize="16" LineHeight="23" TextWrapping="Wrap" Margin="0,0,0,19">Clear the Nicobar Basin and complete all six fleet actions.</TextBlock>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Roster">
+        <ScrollViewer Background="#252629" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Margin="14">
+            <TextBlock Foreground="#F1CC88" FontSize="16" TextWrapping="Wrap" Margin="0,0,0,12">Select a class for its reference entry. Availability changes as the campaign progresses.</TextBlock>
+            <ItemsControl ItemsSource="{Binding RosterPriceRows}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                  <Grid Margin="0,4,16,4">
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="46"/>
+                      <ColumnDefinition Width="*"/>
+                      <ColumnDefinition Width="140"/>
+                      <ColumnDefinition Width="80"/>
+                    </Grid.ColumnDefinitions>
+                    <Image Source="{Binding NationFlag}" Width="30" Height="20" Stretch="Uniform"/>
+                    <Button Grid.Column="1" Command="{Binding OpenReferenceCommand}" HorizontalContentAlignment="Left" Padding="8,4">
+                      <TextBlock Text="{Binding ClassName}" FontSize="15" TextWrapping="Wrap"/>
+                    </Button>
+                    <TextBlock Grid.Column="2" Text="{Binding TypeName}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="12,0" FontSize="15" Foreground="#D2D5D8"/>
+                    <TextBlock Grid.Column="3" Text="{Binding PriceText}" VerticalAlignment="Center" TextAlignment="Right" FontSize="15" Foreground="#F1CC88"/>
+                  </Grid>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+    </TabControl>
+    <Button Grid.Row="1" Content="Close" HorizontalAlignment="Right" Margin="0,10,0,0" Width="108" Height="32" Command="{Binding CloseWindowCommand}"/>
+  </Grid>
+</Page>

@@ -1,0 +1,5 @@
+# Keep campaign files identical across checkouts.
+mod/**/*.xml text eol=lf
+mod/**/*.ini text eol=lf
+mod/**/*.png binary
+scripts/*.py text eol=lf

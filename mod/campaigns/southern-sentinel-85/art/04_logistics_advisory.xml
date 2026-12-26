@@ -1,1 +1,78 @@
-<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"><Viewbox Stretch="Uniform"><Border Width="1100" Height="820" Background="#EAEAEA" Padding="46" TextElement.FontFamily="Courier New" TextElement.Foreground="Black"><StackPanel><TextBlock Text="LOGISTICS ADVISORY" FontSize="28" FontWeight="Bold"/><TextBlock Text="15 July 1985 | COMUSNAVSUPPORT INDIAN OCEAN" FontSize="18" Margin="0,6,0,24"/><TextBlock TextWrapping="Wrap" FontSize="18" LineHeight="28">1. Forward ammunition stocks at Diego Garcia remain adequate for one major fleet action and limited follow-on strikes. Fremantle and Darwin can support repair of light to moderate battle damage but not rapid regeneration after catastrophic losses.<LineBreak/><LineBreak/>2. Convoy scheduling has been compressed. Escorts detached for independent operations will materially increase risk to follow-on reinforcement shipping.<LineBreak/><LineBreak/>3. Commanders are directed to balance offensive opportunities against sustained sea-lane protection requirements. A tactical victory that leaves the logistics chain exposed will be treated as an operational defeat.</TextBlock></StackPanel></Border></Viewbox></Page>
+<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Viewbox Stretch="Uniform">
+    <Border Width="1080" Height="780" Background="#252629" Padding="44,36"
+            TextElement.Foreground="#F1F2F2" TextElement.FontFamily="Arial">
+      <Grid>
+        <StackPanel>
+          <Grid TextElement.FontFamily="Courier New" TextElement.FontSize="19" TextElement.FontWeight="Bold">
+            <Border Background="#F1CC88" Padding="12,7" HorizontalAlignment="Left">
+              <TextBlock Foreground="#252629">PRIORITY</TextBlock>
+            </Border>
+            <TextBlock Foreground="#F1CC88" VerticalAlignment="Center" Margin="160,0,0,0">LOGISTICS ADVISORY</TextBlock>
+            <TextBlock Foreground="#F1CC88" VerticalAlignment="Center" HorizontalAlignment="Right">090600Z JUL 85</TextBlock>
+          </Grid>
+          <Border BorderBrush="#62666A" BorderThickness="0,1,0,1" Padding="0,11" Margin="0,14,0,24">
+            <Grid TextElement.FontFamily="Courier New" TextElement.FontSize="18" TextElement.Foreground="#D2D5D8">
+              <TextBlock>FM   COMBINED MARITIME COMMAND</TextBlock>
+              <TextBlock HorizontalAlignment="Right">TO   TASK GROUP COMMANDER   /   INDIAN OCEAN</TextBlock>
+            </Grid>
+          </Border>
+          <TextBlock FontSize="42" FontWeight="Bold" Margin="0,0,0,6">The next ammunition ship</TextBlock>
+          <Grid Margin="0,23,0,0">
+            <TextBlock FontFamily="Courier New" FontWeight="Bold" FontSize="22" Foreground="#F1CC88">A</TextBlock>
+            <StackPanel Margin="66,0,0,0">
+              <TextBlock FontSize="23" Foreground="#F1CC88" FontWeight="Bold" Margin="0,0,0,6">Sunda to Lombok</TextBlock>
+              <TextBlock FontSize="22" LineHeight="30" TextWrapping="Wrap">Ordnance has released the 1985 loadouts for eligible ships. Darwin can spare a patrol Orion. Check the station’s remaining aircraft before you assign a flight.</TextBlock>
+            </StackPanel>
+          </Grid>
+          <Grid Margin="0,23,0,0">
+            <TextBlock FontFamily="Courier New" FontWeight="Bold" FontSize="22" Foreground="#F1CC88">04A</TextBlock>
+            <StackPanel Margin="66,0,0,0">
+              <TextBlock FontSize="23" Foreground="#F1CC88" FontWeight="Bold" Margin="0,0,0,6">Picket at the Sunda Gate</TextBlock>
+              <TextBlock FontSize="22" LineHeight="30" TextWrapping="Wrap">Keep one escort afloat until three of four merchants clear Sunda. The convoy can then identify the Lombok leader for three minutes. Picket closes when the intercept ends.</TextBlock>
+            </StackPanel>
+          </Grid>
+          <Grid Margin="0,23,0,0">
+            <TextBlock FontFamily="Courier New" FontWeight="Bold" FontSize="22" Foreground="#F1CC88">05A</TextBlock>
+            <StackPanel Margin="66,0,0,0">
+              <TextBlock FontSize="23" Foreground="#F1CC88" FontWeight="Bold" Margin="0,0,0,6">Lifeline South</TextBlock>
+              <TextBlock FontSize="22" LineHeight="30" TextWrapping="Wrap">After Lombok, get at least two ammunition ships through, sink the raiders and keep your escort afloat. If the sortie fails, Darwin can repair your ships but cannot refill their magazines.</TextBlock>
+            </StackPanel>
+          </Grid>
+        </StackPanel>
+        <StackPanel VerticalAlignment="Bottom">
+          <TextBlock Foreground="#D2D5D8" FontSize="15" FontFamily="Courier New" Margin="0,0,0,9">FLEET SAILINGS   /   1985</TextBlock>
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" Background="#393C40" Margin="0,0,4,0" Padding="0,13">
+              <TextBlock TextAlignment="Center" FontSize="17" Foreground="#D2D5D8" FontWeight="Bold">01    Addu</TextBlock>
+            </Border>
+            <Border Grid.Column="1" Background="#393C40" Margin="0,0,4,0" Padding="0,13">
+              <TextBlock TextAlignment="Center" FontSize="17" Foreground="#D2D5D8" FontWeight="Bold">02    Eight Degree</TextBlock>
+            </Border>
+            <Border Grid.Column="2" Background="#393C40" Margin="0,0,4,0" Padding="0,13">
+              <TextBlock TextAlignment="Center" FontSize="17" Foreground="#D2D5D8" FontWeight="Bold">03    Sunda</TextBlock>
+            </Border>
+            <Border Grid.Column="3" Background="#F1CC88" Margin="0,0,4,0" Padding="0,13">
+              <TextBlock TextAlignment="Center" FontSize="17" Foreground="#252629" FontWeight="Bold">04    Lombok</TextBlock>
+            </Border>
+            <Border Grid.Column="4" Background="#393C40" Margin="0,0,4,0" Padding="0,13">
+              <TextBlock TextAlignment="Center" FontSize="17" Foreground="#F1F2F2" FontWeight="Bold">05    Darwin</TextBlock>
+            </Border>
+            <Border Grid.Column="5" Background="#393C40" Margin="0,0,4,0" Padding="0,13">
+              <TextBlock TextAlignment="Center" FontSize="17" Foreground="#F1F2F2" FontWeight="Bold">06    Nicobar</TextBlock>
+            </Border>
+          </Grid>
+        </StackPanel>
+      </Grid>
+    </Border>
+  </Viewbox>
+</Page>

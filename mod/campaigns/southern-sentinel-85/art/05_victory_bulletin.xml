@@ -1,1 +1,49 @@
-<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"><Viewbox Stretch="Uniform"><Border Width="980" Height="1280" Background="AntiqueWhite" Padding="40" TextElement.FontFamily="Times New Roman" TextElement.Foreground="Black"><StackPanel><TextBlock Text="22 July 1985 | SPECIAL EDITION" FontSize="22" Margin="0,0,0,12"/><Rectangle Height="4" Fill="Black"/><TextBlock Text="ALLIED NAVAL FORCES STABILIZE INDIAN OCEAN ROUTES AFTER SERIES OF SHARP ENGAGEMENTS" FontSize="32" FontWeight="Bold" TextWrapping="Wrap" TextAlignment="Center" Margin="0,20,0,20"/><TextBlock TextWrapping="Wrap" FontSize="20" LineHeight="30">Coalition commanders announced today that the immediate Soviet threat to Indian Ocean convoy traffic has been blunted after repeated naval clashes across the eastern and central approaches.<LineBreak/><LineBreak/>While scattered submarine and air threats remain, the destruction of several raider formations and the disruption of Soviet forward logistics have restored confidence to the shipping lanes connecting Australia, the Gulf, and the wider Pacific war effort.<LineBreak/><LineBreak/>Naval sources cautioned that the campaign required strict economy of force and sustained escort work as much as headline surface victories.</TextBlock></StackPanel></Border></Viewbox></Page>
+<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Viewbox Stretch="Uniform">
+    <Border Width="1080" Height="780" Background="#F2EFDF" Padding="44,28"
+            TextElement.Foreground="#1E2524" TextElement.FontFamily="Times New Roman">
+      <Grid>
+        <StackPanel>
+          <TextBlock FontSize="62" FontWeight="Bold" TextAlignment="Center">The Western Shipping Gazette</TextBlock>
+          <Border BorderThickness="0,4,0,1" BorderBrush="#232823" Margin="0,9,0,19" Padding="0,8">
+            <Grid TextElement.FontFamily="Arial" TextElement.FontSize="16">
+              <TextBlock>FREMANTLE    /    No. 211</TextBlock>
+              <TextBlock HorizontalAlignment="Center" FontWeight="Bold">WEDNESDAY 31 JULY 1985</TextBlock>
+              <TextBlock HorizontalAlignment="Right">FINAL EDITION    40c</TextBlock>
+            </Grid>
+          </Border>
+          <TextBlock FontSize="57" FontWeight="Bold" TextWrapping="Wrap">All hands safe as Marigold docks</TextBlock>
+          <TextBlock FontSize="27" FontStyle="Italic" Margin="0,6,0,26" TextWrapping="Wrap">After a month of silence the first call went to a shipping agent in Fremantle</TextBlock>
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="540"/>
+              <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel Margin="0,0,24,0">
+              <TextBlock FontSize="25" FontWeight="Bold" LineHeight="30" TextWrapping="Wrap">DARWIN — The Marigold passed the breakwater just after dawn yesterday. All twenty-three hands came ashore.</TextBlock>
+              <TextBlock FontSize="24" LineHeight="29" TextWrapping="Wrap" Margin="0,16,0,14">Her master, Peter Orr, said he had put into a quiet anchorage and kept his transmitter cold until the all-clear. He rang Ruth Bell from the wharf while a truck collected the last crate of pump parts.</TextBlock>
+              <TextBlock FontSize="24" LineHeight="29" FontStyle="Italic" TextWrapping="Wrap">“On the way in we heard the pilot ask another ship to wait her turn. I’d forgotten how good it sounds to be in a queue.”</TextBlock>
+            </StackPanel>
+            <Border Grid.Column="1" Padding="22,0,0,0" BorderThickness="1,0,0,0" BorderBrush="#9B998B">
+              <StackPanel>
+                <Border BorderThickness="1" BorderBrush="#363832">
+                  <Image Source="{Binding Assets[gazette_home]}" Stretch="UniformToFill" Height="253"/>
+                </Border>
+                <TextBlock FontFamily="Arial" FontSize="18" LineHeight="22" TextWrapping="Wrap" Margin="0,8,0,4">Lines ashore at Darwin after the reopening of the route.</TextBlock>
+                <TextBlock FontFamily="Arial" FontSize="16" FontStyle="Italic">Wharf correspondent</TextBlock>
+              </StackPanel>
+            </Border>
+          </Grid>
+        </StackPanel>
+        <Border VerticalAlignment="Bottom" BorderThickness="0,3,0,1" BorderBrush="#232823" Padding="0,12">
+          <Grid TextElement.FontFamily="Arial" TextElement.FontSize="18">
+            <TextBlock FontWeight="Bold">SHIPPING MOVEMENTS</TextBlock>
+            <TextBlock Margin="249,0,0,0">DARWIN   /   For Colombo</TextBlock>
+            <TextBlock HorizontalAlignment="Right" FontWeight="Bold">Marigold to sail with the evening tide</TextBlock>
+          </Grid>
+        </Border>
+      </Grid>
+    </Border>
+  </Viewbox>
+</Page>
