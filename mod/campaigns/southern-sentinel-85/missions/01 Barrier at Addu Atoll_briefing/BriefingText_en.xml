@@ -43,7 +43,7 @@
       <Border Grid.Row="2" Background="#292B2F" BorderBrush="#4A4D52" BorderThickness="1" Padding="12,7" Margin="0,0,0,6">
         <StackPanel>
           <TextBlock FontSize="13" FontWeight="Bold" Foreground="#F1CC88">TACTICAL NOTES</TextBlock>
-          <TextBlock TextWrapping="Wrap" FontSize="16" FontWeight="Bold" LineHeight="21" Foreground="#F1F2F2" Margin="0,5,0,0">Even if the card reads 0/1, select Manage to check the Orion. A Soviet scout is overhead. Ships east of Addu are neutral.</TextBlock>
+          <TextBlock TextWrapping="Wrap" FontSize="16" FontWeight="Bold" LineHeight="21" Foreground="#F1F2F2" Margin="0,5,0,0">An assigned Orion starts airborne. Open Air in Formation Manager and double-click Trident 1. A Soviet scout is overhead. Ships east of Addu are neutral.</TextBlock>
         </StackPanel>
       </Border>
       <Border Grid.Row="3" Background="#252629" BorderBrush="#4A4D52" BorderThickness="1" Padding="12,7" Margin="0,0,0,6">

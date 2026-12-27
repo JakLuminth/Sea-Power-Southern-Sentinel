@@ -12,9 +12,9 @@ A freighter bound for Darwin misses two radio calls. Two other masters refuse to
 2. Close Sea Power before replacing an old copy. Extract the `southern-sentinel-85` folder into `Sea Power/Sea Power_Data/StreamingAssets/`. For a source checkout, the contents of [mod](mod) belong directly inside that folder. The expected path is `StreamingAssets/southern-sentinel-85/_info.ini`. Keep the game's `original` directory separate. Use only one enabled copy of the campaign.
 3. Enable **Southern Sentinel '85 (NATO TFM)** in the mod manager. Restart the game if prompted. Open Campaigns and **start a new campaign**. The node order, aircraft inventory and persistent units have changed. Existing campaign and tactical saves have no migration.
 4. **Historical Reinforcements** is the default. You start with HMAS Perth, USS Moosbrugger and HMS Brilliant. Choose **Points-Based** to select a difficulty and assemble your own force. Read the opening signal and the first issue of *The Western Shipping Gazette*.
-5. At Addu, put one group in the blue rectangle. Under **Starting Airborne Flights**, select **Manage** to check the VP-26 Orion’s loadout. The map card can read **0/1** even with a patrol assigned. Check the aircraft and reserved stores inside **Manage**. **Recon** carries two Harpoons and four torpedoes. **Anti Ship Heavy** carries four Harpoons.
+5. At Addu, put one group in the blue rectangle. Diego Garcia supplies the P-3C Orion in both fleet modes. No purchase is needed. Open **Starting Airborne Flights → Manage** to choose the aircraft and loadout. **Recon** carries two Harpoons and four torpedoes. **Anti Ship Heavy** carries four Harpoons.
 
-At Addu, keep your flagship afloat and check which merchants are neutral. The in-game rules panel has fleet orders, sortie deadlines, air support, honours and roster prices.
+If you assigned an Orion, it starts airborne. Open **Formation Manager → Air** and double-click **Trident 1** to select it. Keep your flagship afloat and check which merchants are neutral. The in-game rules panel has fleet orders, sortie deadlines, air support, honours and roster prices.
 
 ## Choose a commander and fleet
 
@@ -82,7 +82,8 @@ Every sortie below closes when you finish the indicated fleet action. You can fl
 
 ### Aircraft, losses and awards
 
-- Diego Garcia starts with three VP-26 Orions. A replacement follows Darwin. Darwin has four Australian Orions and four US F-15As. These airfields have finite aircraft and stores.
+- Diego Garcia supplies starting flights for **01, 02 and 06**. It starts with three VP-26 Orions and gets a replacement after Darwin.
+- Darwin supplies starting flights for **04, 05A and 05**. It starts with four Australian Orions and four US F-15As. In **06A**, select **Darwin Air Base → Flight Deck** in battle to launch surviving aircraft. Both airfields have finite aircraft and stores.
 - Each attempt at Hammer starts with three F-111Cs from Learmonth carrying four Harpoons each. There is no second flight. Allow fuel for recovery.
 - Shared enemy hulls can return if they survive. Later encounters also have protected reserves. Light and moderate player damage can be repaired. Heavy damage rules out a port repair.
 - Five fictional joint awards cover the Addu action, the Lombok submarine, the Darwin convoy, both submarine withdrawals and campaign completion. The final Gazette and service record follow Last Light. The record includes fleet and squadron entries and a PNG export control.
