@@ -3,3 +3,8 @@ mod/**/*.xml text eol=lf
 mod/**/*.ini text eol=lf
 mod/**/*.png binary
 scripts/*.py text eol=lf
+
+# Preserve the files used for the Steam Workshop listing.
+workshop/*.txt text eol=lf
+workshop/**/*.jpg binary
+workshop/**/*.png binary

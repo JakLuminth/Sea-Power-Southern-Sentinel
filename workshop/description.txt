@@ -1,0 +1,23 @@
+Updated for Sea Power 0.9.3. Start a new campaign. Campaign and battle saves from the previous version are incompatible.
+
+June 1985. The freighter Marigold has missed two radio calls south of India. Two more captains refuse to sail for Darwin without an escort. Your orders take you to Addu Atoll.
+
+Lead a mixed task group as a US Navy, Royal Australian Navy or Royal Navy captain. Fight through the Sunda and Lombok straits, get the convoys to Darwin and hunt down the last raiders in the Nicobar Basin.
+
+Six fleet actions and seven optional sorties
+
+Slip a submarine past the Sabang patrols, land eight specialists on Christmas Island or fly three F-111Cs out of Learmonth. A successful strike on the Soviet supply ships can keep an anti-submarine patrol out of the battle for Darwin.
+
+Enemy formations draw from a roster of 69 ships. You may meet a surviving opponent again. Your own losses, damage and ammunition use carry forward. Each optional sortie closes when you win the next fleet action, so decide which risks to take before moving on.
+
+Choose your fleet
+
+Historical Reinforcements starts you with HMAS Perth, USS Moosbrugger and HMS Brilliant. More ships arrive in Reserve as the campaign progresses.
+
+Points-Based lets you build your own group from 46 ships that become available over the campaign. Ships from your own navy cost 20% less.
+
+Getting started
+
+Enable one copy of Southern Sentinel '85 in the Mod Manager. At Addu, place your group in the blue box. Under Starting Airborne Flights, choose Manage to check the Orion's loadout. Campaign Rules lists the optional mission deadlines, reinforcements and awards.
+
+Fictional Indian Ocean campaign for Task Force Mode. English only.

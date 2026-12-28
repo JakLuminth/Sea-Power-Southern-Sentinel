@@ -1,0 +1,11 @@
+Southern Sentinel '85 v2.0.0 | Sea Power 0.9.3 overhaul
+
+Start a new campaign after updating. The mission order, fleets and aircraft inventories have changed. Previous campaign and battle saves are incompatible.
+
+- Enemy groups now vary between playthroughs and draw from a persistent roster of 69 ships.
+- Added a Royal Navy commander, eight selectable British escorts and Royal Navy helicopters.
+- Added Historical Reinforcements as the default start. Points-Based remains available for custom fleets.
+- Added The Missing Signal, a helicopter or boat transfer under fire off Christmas Island.
+- Reworked all seven optional sorties. Each has a deadline and can affect a later fleet action.
+- Revised convoy routes, withdrawal objectives, aircraft stores and mission retries.
+- Rewrote all 13 briefings and redesigned the newspaper reports. Added mission illustrations, five awards and a final service record.

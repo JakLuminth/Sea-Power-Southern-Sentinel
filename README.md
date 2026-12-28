@@ -6,10 +6,16 @@ A freighter bound for Darwin misses two radio calls. Two other masters refuse to
 
 ![Barrier at Addu Atoll](mod/campaigns/southern-sentinel-85/art/missions/01.png)
 
+## Steam Workshop
+
+Subscribe to [Southern Sentinel ’85 on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3776046166) for automatic installation and updates. Enable only one copy of the campaign in Sea Power’s Mod Manager.
+
+The [workshop/](workshop) folder contains the [cover](workshop/cover.jpg), [screenshots in display order](workshop/screenshots), [description](workshop/description.txt) and [change notes](workshop/change-notes.txt) for the listing. Only the contents of [mod/](mod) belong in the game.
+
 ## Start here
 
 1. Use the Steam build with the 0.9.3 campaign features. Development checks used **0.9.3-261116**. The mod relies on dynamic formations, task force deployment, campaign airfields, ground forces and mission variables. Older builds can leave whole formations out of the battle.
-2. Close Sea Power before replacing an old copy. Extract the `southern-sentinel-85` folder into `Sea Power/Sea Power_Data/StreamingAssets/`. For a source checkout, the contents of [mod](mod) belong directly inside that folder. The expected path is `StreamingAssets/southern-sentinel-85/_info.ini`. Keep the game's `original` directory separate. Use only one enabled copy of the campaign.
+2. **Manual installation only.** Close Sea Power before replacing an old copy. Extract the `southern-sentinel-85` folder into `Sea Power/Sea Power_Data/StreamingAssets/`. For a source checkout, copy the contents of `mod/` into `StreamingAssets/southern-sentinel-85/`. Check that `StreamingAssets/southern-sentinel-85/_info.ini` exists. Keep the game's `original` directory separate.
 3. Enable **Southern Sentinel '85 (NATO TFM)** in the mod manager. Restart the game if prompted. Open Campaigns and **start a new campaign**. The node order, aircraft inventory and persistent units have changed. Existing campaign and tactical saves have no migration.
 4. **Historical Reinforcements** is the default. You start with HMAS Perth, USS Moosbrugger and HMS Brilliant. Choose **Points-Based** to select a difficulty and assemble your own force. Read the opening signal and the first issue of *The Western Shipping Gazette*.
 5. At Addu, put one group in the blue rectangle. Diego Garcia supplies the P-3C Orion in both fleet modes. No purchase is needed. Open **Starting Airborne Flights → Manage** to choose the aircraft and loadout. **Recon** carries two Harpoons and four torpedoes. **Anti Ship Heavy** carries four Harpoons.
